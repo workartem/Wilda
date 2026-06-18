@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+	--color-paper: #f3efe6;
+	--color-sand: #e3dbcf;
+	--color-sage: #c2c9b2;
+	--color-sage-deep: #aeb79c;
+	--color-taupe: #766161;
+	--color-espresso: #1c0101;
+	--color-terracotta: #c0552b;
+	--color-terracotta-soft: #d8703e;
+
+	--font-display: var(--font-bricolage), "Helvetica Neue", Arial, sans-serif;
+	--font-body: var(--font-hanken), "Helvetica Neue", Arial, sans-serif;
+	--font-serif: var(--font-fraunces), Georgia, serif;
+
+	--animate-marquee: marquee 28s linear infinite;
+}
+
+@keyframes marquee {
+	from {
+		transform: translateX(0);
+	}
+	to {
+		transform: translateX(-50%);
+	}
+}
+
+:root {
+	--ink-60: rgba(28, 1, 1, 0.62);
+	--ink-40: rgba(28, 1, 1, 0.4);
+	--hairline: rgba(28, 1, 1, 0.14);
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	background: var(--color-paper);
+	color: var(--color-espresso);
+	font-family: var(--font-body);
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+/* Scroll reveal */
+.reveal {
+	opacity: 0;
+	transform: translateY(26px);
+	transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal[data-in="true"] {
+	opacity: 1;
+	transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	.reveal {
+		opacity: 1;
+		transform: none;
+		transition: none;
+	}
+	.animate-marquee {
+		animation: none !important;
+	}
+}

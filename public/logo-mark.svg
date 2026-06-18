@@ -1,0 +1,12 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wilda bloom mark">
+  <g>
+    <g fill="#C0552B">
+      <ellipse cx="60" cy="30" rx="15" ry="26"/>
+      <ellipse cx="60" cy="30" rx="15" ry="26" transform="rotate(72 60 60)"/>
+      <ellipse cx="60" cy="30" rx="15" ry="26" transform="rotate(144 60 60)"/>
+      <ellipse cx="60" cy="30" rx="15" ry="26" transform="rotate(216 60 60)"/>
+      <ellipse cx="60" cy="30" rx="15" ry="26" transform="rotate(288 60 60)"/>
+    </g>
+    <circle cx="60" cy="60" r="12" fill="#1C0101"/>
+  </g>
+</svg>
